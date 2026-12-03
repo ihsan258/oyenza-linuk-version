@@ -137,7 +137,6 @@ objc2-quartz-core = "=0.3.2"
 # The update file's signature (services/update.rs): the P-256 code phone
 # drop's WebRTC already builds into the Mac app (same version, nothing new).
 libc = "0.2"
-dbus = "0.9"
 
 [build-dependencies]
 embed-resource = "2.5"
