@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Oyenza Studio
+GenericName=Dynamic Island
+Comment=A living notch for your screen: music with lyrics, timer, shelf, prayer times and more
+Comment[id]=Dynamic Island untuk layarmu: musik dengan lirik, timer, shelf, waktu sholat dan lainnya
+Exec=oyenza-studio
+Icon=oyenza-studio
+Terminal=false
+Categories=Utility;GTK;
+Keywords=notch;island;dynamic island;music;lyrics;timer;pomodoro;shelf;
+StartupWMClass=oyenza-studio
+StartupNotify=false
